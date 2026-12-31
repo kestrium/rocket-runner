@@ -1,0 +1,12 @@
+{
+  "name": "example-desktop",
+  "projectsDir": "~/projects",
+  "slots": 2,
+  "defaultAgent": "claude",
+  "agents": {
+    "claude": { "defaultModel": "sonnet" },
+    "codex": {}
+  },
+  "gates": { "publish": true, "protectedBranches": ["main", "master", "production"] },
+  "notify": { "url": "https://example.com/REPLACE_ME_HOOK", "on": ["needs_approval", "done", "failed"] }
+}

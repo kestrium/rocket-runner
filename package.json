@@ -1,0 +1,25 @@
+{
+  "name": "rocket-runner",
+  "version": "0.1.0",
+  "description": "Run Claude Code and Codex on your own computer from Grok Bot or any MCP client, with approval gates.",
+  "license": "MIT",
+  "type": "module",
+  "private": false,
+  "engines": { "node": ">=22.18" },
+  "bin": { "rocket-runner": "dist/cli.js" },
+  "files": ["dist"],
+  "scripts": {
+    "start": "node src/cli.ts start",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build"
+  },
+  "repository": { "type": "git", "url": "https://github.com/kestrium/rocket-runner.git" },
+  "keywords": ["mcp", "grok", "grok-bot", "claude-code", "codex", "agents", "remote"],
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3"
+  }
+}
